@@ -1,0 +1,17 @@
+{
+ "versions": [
+  {
+   "v": "v40",
+   "date": "2026-12-29",
+   "size": 1238096,
+   "sha256": "d9f24e9679ffedf53e68e29315530e2d7a6219d1394801c90d270aad17382f1b",
+   "data": 14,
+   "notes": [
+    "Aggiornamenti direttamente dall'app",
+    "Se una versione nuova non parte, torna da sola la precedente",
+    "Bassi uguali abbassando il volume dal telefono o dal Bombo",
+    "Punto di intervento del limiter indicato sul volume"
+   ]
+  }
+ ]
+}
