@@ -1,6 +1,19 @@
 {
  "versions": [
   {
+   "v": "v41",
+   "date": "2026-12-30",
+   "size": 1238864,
+   "sha256": "aba42829e61a0837fdf75acc03aac23bce9e6f379598b2a892c6055ba8065dd9",
+   "data": 14,
+   "notes": [
+    "Nuova organizzazione in quattro schede: Ascolto, Suono, Monitor e Impostazioni",
+    "I preset personali si scelgono direttamente in Ascolto",
+    "Spettro, livelli e statistiche sono raccolti in Monitor",
+    "In Impostazioni ogni voce mostra il valore attuale. Il suono non cambia"
+   ]
+  },
+  {
    "v": "v40",
    "date": "2026-12-29",
    "size": 1238096,
