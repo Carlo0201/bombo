@@ -1,6 +1,16 @@
 {
  "versions": [
   {
+   "v": "v46",
+   "date": "2026-12-30",
+   "size": 1249712,
+   "sha256": "75043a96d18025897fbf4f11262c61ea9cf70388d0c234a677a8eb608865eb6e",
+   "data": 15,
+   "notes": [
+    "Bass Boost da 0 a 6: i livelli fino a 6 suonano come prima, quelli salvati più alti diventano 6"
+   ]
+  },
+  {
    "v": "v45",
    "date": "2026-12-30",
    "size": 1249552,
