@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "v42",
+   "date": "2026-12-30",
+   "size": 1236736,
+   "sha256": "36cc7f284c772db3abab5a6005b4bff0d39c862bb05b645d02dd4d2a83e9d931",
+   "data": 15,
+   "notes": [
+    "Ad alto volume più SuperBass e meno Bass Boost sotto l'accordo del reflex",
+    "Compressione automatica ad alto volume",
+    "Protezione termica degli altoparlanti",
+    "Nuova voce Accordo reflex in Impostazioni, 60 Hz di partenza",
+    "Rimossi i preset automatici"
+   ]
+  },
+  {
    "v": "v41",
    "date": "2026-12-30",
    "size": 1238864,
