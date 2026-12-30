@@ -1,6 +1,19 @@
 {
  "versions": [
   {
+   "v": "v45",
+   "date": "2026-12-30",
+   "size": 1249552,
+   "sha256": "cc184f374c7940537c34c8ecd3bee9ca7cae659b23c7d2d831e2e041e1d1f1e6",
+   "data": 15,
+   "notes": [
+    "SuperBass mantenuto costante a qualsiasi volume del telefono",
+    "Misura del volume di ascolto più precisa per il Bass Boost, con compensazione ridotta sui brani già ricchi di bassi",
+    "Accordo reflex a 56 Hz e taratura rivista ad alto volume",
+    "Avvio più robusto del registro completo"
+   ]
+  },
+  {
    "v": "v44",
    "date": "2026-12-30",
    "size": 1247296,
