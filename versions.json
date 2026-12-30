@@ -1,6 +1,17 @@
 {
  "versions": [
   {
+   "v": "v47",
+   "date": "2026-12-30",
+   "size": 1251216,
+   "sha256": "8679d4744770f140facc03be9c2923a611aaba73eb8ed560cd91ce52da13d3c2",
+   "data": 15,
+   "notes": [
+    "Meno turbolenze dal tubo reflex: con bassi molto forti la spinta intorno all'accordo si riduce quando la velocità stimata dell'aria supera 10 m/s. Sotto quel livello i bassi restano uguali",
+    "In Monitor c'è la voce Aria nel reflex (stima)"
+   ]
+  },
+  {
    "v": "v46",
    "date": "2026-12-30",
    "size": 1249712,
