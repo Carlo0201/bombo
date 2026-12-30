@@ -1,6 +1,18 @@
 {
  "versions": [
   {
+   "v": "v44",
+   "date": "2026-12-30",
+   "size": 1247296,
+   "sha256": "9af627a2c6bacf8adb843a82c2e7abf25cb22e8e46a1677b6f53bb67af09457a",
+   "data": 15,
+   "notes": [
+    "Registro completo scaricabile da Registro di sistema: radio, connessioni, memoria, temperatura e riavvii, conservato anche senza alimentazione",
+    "Controllo automatico della rete Bombo e della pagina: in caso di blocco si riavvia la radio, poi se necessario l'ESP32, senza interrompere la musica",
+    "Il suono non cambia"
+   ]
+  },
+  {
    "v": "v43",
    "date": "2026-12-30",
    "size": 1237344,
