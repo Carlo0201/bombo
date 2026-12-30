@@ -1,6 +1,19 @@
 {
  "versions": [
   {
+   "v": "v43",
+   "date": "2026-12-30",
+   "size": 1237344,
+   "sha256": "465aa66b597ddc04485a5726363c71dff892c9be2ae3a14daca5f6cdf813f9bf",
+   "data": 15,
+   "notes": [
+    "Corretto l'errore che lasciava il Bombo irraggiungibile dopo una caduta del Wi-Fi",
+    "Se la rete si interrompe, dopo circa 40 secondi passa da solo a Diretta e ci resta finché non si seleziona Rete Wi-Fi",
+    "Le cadute compaiono nel Registro di sistema con il motivo",
+    "L'avviso sulle regolazioni compare solo tornando a una versione precedente"
+   ]
+  },
+  {
    "v": "v42",
    "date": "2026-12-30",
    "size": 1236736,
