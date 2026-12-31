@@ -1,6 +1,18 @@
 {
  "versions": [
   {
+   "v": "v48",
+   "date": "2027-01-01",
+   "size": 1251296,
+   "sha256": "fbbdcc2f58839b286d360c4382e7cd0407d1625bacc8ae0451c66ce10bbd9608",
+   "data": 15,
+   "notes": [
+    "Meno compressione ad alto volume: tolti i 2 dB aggiunti prima dei limitatori",
+    "Livello automatico: quando i picchi dei bassi superano di molto il limite, tutto il suono si abbassa piano, fino a 4 dB, invece di essere schiacciato a ogni colpo. Si vede in Monitor",
+    "Con alimentazione a 20 V il larga banda può salire di 1 dB in più"
+   ]
+  },
+  {
    "v": "v47",
    "date": "2026-12-30",
    "size": 1251216,
